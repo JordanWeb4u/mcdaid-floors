@@ -1,7 +1,7 @@
 :root{--ink:#242424;--green:#242424;--green2:#3a3a3a;--lime:#e3212b;--paper:#fff;--line:#e3e3e3}
 body{background:var(--paper)}
 .topbar{background:#171717}
-.hero-image{background-image:url("site files - e62d2f4b-807c-4380-a659-7c79454ddfff/IMG_7024_edited.jpg");background-position:center 44%}
+.hero-image{background-image:url("IMG_7024_edited_edited.jpg");background-position:center 44%}
 .hero-shade{background:linear-gradient(90deg,rgba(15,15,15,.88),rgba(15,15,15,.64) 45%,rgba(15,15,15,.16)),linear-gradient(0deg,rgba(15,15,15,.52),transparent 56%)}
 .hero h1 em,.statement h2 em{color:#ff4a4f}
 .button-lime{background:#e72b32;color:white}.button-lime:hover{background:#c81f26}
@@ -28,7 +28,7 @@ body{background:var(--paper)}
 .contact-form{border-top:3px solid #e72b32}
 .button-dark{background:#202321}.button-dark:hover{background:#3a403c}
 .detail-icon{background:#f6e5e4;color:#c7232a}
-.statement-bg{background-image:linear-gradient(90deg,rgba(18,18,18,.97),rgba(18,18,18,.83) 55%,rgba(18,18,18,.64)),url("site files - e62d2f4b-807c-4380-a659-7c79454ddfff/PHOTO-2022-10-20-15-12-25.jpg")!important}
+.statement-bg{background-image:linear-gradient(90deg,rgba(18,18,18,.97),rgba(18,18,18,.83) 55%,rgba(18,18,18,.64)),url("IMG_7025_edited.jpg")!important}
 footer{background:#171717}
 .brand-logo{display:block;width:82px;height:62px;object-fit:contain;flex:0 0 auto}
 .brand-copy strong{color:var(--ink)}
